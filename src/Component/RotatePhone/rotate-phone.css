@@ -1,0 +1,19 @@
+#rotate-your-phone {
+  max-width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@media (orientation: landscape) {
+  #rotate-your-phone {
+    display: none;
+  }
+}
+
+@media (orientation: portrait) {
+  #app {
+    display: none;
+  }
+}

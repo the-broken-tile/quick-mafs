@@ -1,0 +1,14 @@
+{
+  "cachePrefix": "quick_mafs.v0.1",
+  "debug": false,
+  "sumGrowthCoefficient": 0.8,
+  "minEnemyValue": 3,
+  "minInitial": 5,
+  "maxInitial": 15,
+  "initialTime": 180000,
+  "fightDuration": 1000,
+  "timeAddedPerWin": 2000,
+  "maxEnemies": 5,
+  "totalLevels": 10,
+  "totalEnemies": 12
+}

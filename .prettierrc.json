@@ -1,0 +1,8 @@
+{
+  "trailingComma": "all",
+  "semi": false,
+  "singleQuote": false,
+  "experimentalTernaries": true,
+  "bracketSameLine": false,
+  "arrowParens": "avoid"
+}

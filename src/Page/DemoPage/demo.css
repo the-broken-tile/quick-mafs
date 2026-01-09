@@ -1,0 +1,7 @@
+body.demo {
+  overflow: auto;
+}
+
+.example {
+  border-bottom: 1px solid white;
+}

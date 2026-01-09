@@ -1,0 +1,52 @@
+body.game {
+  overflow: hidden;
+}
+body.game {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-size: 18px;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.fighter {
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.fighter {
+  width: var(--sprite-width);
+  height: var(--sprite-height);
+}
+
+.me {
+  translate: calc(25vw - 50%) calc(50vh - 50%);
+}
+.enemy-position-1 {
+  translate: 50vw;
+}
+.enemy-position-2 {
+  translate: calc(100vw - 100%);
+}
+
+.enemy-position-3 {
+  translate: 50vw calc(100vh - 100%);
+}
+
+.enemy-position-4 {
+  translate: calc(100vw - 100%) calc(100vh - 100%);
+}
+
+.enemy-position-5 {
+  translate: calc(75vw - 50%) calc(50vh - 50%);
+}
+.fighter.fighting {
+  translate: calc(50vw - 50%) calc(50vh - 50%) !important;
+  transition: translate var(--animation-duration) ease;
+}

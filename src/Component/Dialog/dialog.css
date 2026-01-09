@@ -1,0 +1,35 @@
+.dialog {
+  position: fixed;
+  top: var(--dialog-padding);
+  left: var(--dialog-padding);
+  bottom: var(--dialog-padding);
+  right: var(--dialog-padding);
+  padding: 1rem;
+  z-index: 3;
+  background: var(--background-color);
+  opacity: 0.9;
+  border-radius: 1rem;
+  border: 3px solid var(--foreground-color);
+}
+
+.dialog-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: rgba(200, 200, 200, 0.5);
+  z-index: 2;
+}
+
+.close-dialog {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  padding: 1rem;
+  cursor: pointer;
+}
+.close-dialog:after {
+  content: "x";
+}

@@ -1,0 +1,16 @@
+body.main-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.main-menu .orc {
+  left: 45%;
+}
+
+.main-menu .soldier {
+  left: 55%;
+  transform: translateX(-100%);
+}

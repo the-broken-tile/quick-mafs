@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("https://mdn.github.io/shared-assets/fonts/SourceSansPro-Regular.otf")
+    format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --background-color: black;
+  --foreground-color: white;
+  --text-shadow: 0.5px;
+  --text-shadow-color: var(--foreground-color);
+  --animation-duration: 1s;
+  --dialog-padding: 10%;
+  --sprite-width: 200px;
+  --sprite-height: 200px;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--foreground-color);
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-size: 18px;
+  height: 100vh;
+}

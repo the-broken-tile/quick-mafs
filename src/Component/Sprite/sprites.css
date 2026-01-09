@@ -1,0 +1,70 @@
+@keyframes idle {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: calc(-6 * var(--sprite-width));
+  }
+}
+
+@keyframes dying {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: calc(-4 * var(--sprite-width));
+  }
+}
+
+@keyframes fighting {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: calc(-6 * var(--sprite-width));
+  }
+}
+
+.enemy .orc {
+  /** Mirror it to face the hero. */
+  transform: scaleX(-1);
+}
+.orc,
+.soldier {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-block;
+  width: var(--sprite-width);
+  height: var(--sprite-height);
+  background-position-y: 0;
+  background-position-x: 0;
+}
+
+.soldier {
+  background-image: url("soldier@2x.png");
+}
+.orc {
+  background-image: url("orc@2x.png");
+}
+
+.idle {
+  animation: idle 1s steps(6) infinite;
+}
+.dying {
+  background-position-y: var(--sprite-height);
+  animation: dying 1s steps(4) forwards;
+}
+.dead {
+  background-position-x: calc(-3 * var(--sprite-width));
+  background-position-y: var(--sprite-height);
+}
+.fighting {
+  background-position-y: calc(4 * var(--sprite-height));
+  animation: fighting 1s steps(6) infinite;
+}
+
+#central-fighter {
+  translate: calc(50vw - 0.5 * var(--sprite-height))
+    calc(50vh - 0.5 * var(--sprite-height));
+}

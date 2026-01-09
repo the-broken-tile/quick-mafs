@@ -1,0 +1,45 @@
+@keyframes scroll {
+  0% {
+    translate: 0 0;
+  }
+  25%,
+  50% {
+    translate: 0 -100%;
+  }
+  75%,
+  100% {
+    translate: 0 0;
+  }
+}
+
+.value {
+  display: block;
+  font-variant-numeric: slashed-zero;
+  font-family: courier;
+  /*font-family: "Source Sans Pro", sans-serif;*/
+  font-size: 1.2rem;
+  font-weight: bolder;
+  white-space: nowrap;
+  text-align: center;
+  height: 1.2rem;
+  line-height: 1.2rem;
+  overflow-y: hidden;
+}
+
+.me .value {
+  color: darkgreen;
+}
+.enemy .value {
+  color: red;
+}
+
+.normalized {
+  display: none;
+}
+.equation,
+.displayed .normalized {
+  display: block;
+}
+.displayed * {
+  animation: scroll 6s steps(9) infinite;
+}
