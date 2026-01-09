@@ -1,0 +1,27 @@
+{
+  "short_name": "Quick mafs",
+  "name": "Quick mafs",
+  "icons": [
+    {
+      "src": "nerd16.png",
+      "type": "image/png",
+      "sizes": "16x16"
+    },
+    {
+      "src": "nerd192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "nerd512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "display_override": ["fullscreen", "minimal-ui"],
+  "orientation": "landscape",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
